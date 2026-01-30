@@ -1,0 +1,32 @@
+# Dependencies
+**/node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+
+# Build outputs
+**/dist/
+dist-deploy/
+
+# Astro
+**/.astro/
+**/_astro/
+
+# Environment files
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*

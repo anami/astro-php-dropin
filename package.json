@@ -1,0 +1,13 @@
+{
+  "name": "astro-php-dropin",
+  "private": true,
+  "scripts": {
+    "dev:php": "php -S 127.0.0.1:8787 -t backend",
+    "dev:astro": "npm --prefix frontend run dev",
+    "dev": "concurrently -n PHP,ASTRO -c auto \"npm run dev:php\" \"npm run dev:astro\"",
+    "build:deploy": "./deploy/build-and-stage.sh"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
